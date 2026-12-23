@@ -8,4 +8,4 @@ One file, `index.html`, with no build step. KaTeX loads from a CDN. Sequence dat
 
 ---
 
-Built with the help of Claude
+<img src="https://cdn.simpleicons.org/claude" width="16" height="16" align="center" alt=""> Built with the help of Claude.
